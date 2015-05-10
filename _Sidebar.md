@@ -14,8 +14,8 @@
   * [[GitHub, Monticello]]
   * [[Test Auto Runner]]
 * **Developer's Guide**
-  * [[Enter and Leave DemoMode]]
   * [[Push & Pull Code]]
+  * [[Enter and Leave DemoMode]]
   * Code
     * [[SwtProjectXXDemo]]
     * [[FontDictionary]]
