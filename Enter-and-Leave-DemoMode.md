@@ -20,4 +20,7 @@ Nun sollte die Schrift in (fast) allen Fenstern wieder so aussehen wie vor begin
 
 `SwtProjectXXDemo close`
 
-Dies kann notwendig sein wenn neue Methoden oder Klassen hinzugefügt werden die nur beim erstellen des DemoModes initialisiert werden. 
+Dies kann notwendig sein wenn neue Methoden oder Klassen hinzugefügt werden die nur beim erstellen des DemoModes initialisiert werden.
+Dabei wird zuerst der DemoMode beendet und dann erst die Instanz beendet.
+
+Möglicherweise nur zu Entwicklungszwecken nötig.
