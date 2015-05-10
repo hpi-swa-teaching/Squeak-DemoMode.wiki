@@ -1,6 +1,6 @@
 # Table of Contents
   * **[[Home]]**
-  * **[[Introduction]]
+  * **[[Introduction]]**
     * User Stories
       * [[DemoMode anschalten]]
       * [[DemoMode ausschalten]]
