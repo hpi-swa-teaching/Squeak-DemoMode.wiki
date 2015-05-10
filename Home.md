@@ -13,5 +13,5 @@
   * Code
     * [[SwtProjectXXDemo]]
     * [[FontDictionary]]
-* ** Customer Meetings**
+* **Customer Meetings**
   * [[Customer Meeting 12.05.2015 | Customer Meeting #1]]
