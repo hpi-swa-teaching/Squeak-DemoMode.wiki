@@ -2,7 +2,7 @@ Um das Projekt von Github in das Squeak Image zu bekommen sind folgende Schritte
 
 1. Zuerst muss das Repo Lokal gespeichert werden (Verzeichnis ist egal): 
   
-  git clone https://github.com/HPI-SWA-Teaching/SWT15-Project-11.git
+  `git clone https://github.com/HPI-SWA-Teaching/SWT15-Project-11.git`
   
   (unter Windows z.B. mit Git Bash)
 
