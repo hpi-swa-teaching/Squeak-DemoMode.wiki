@@ -11,4 +11,8 @@ Dies kann durch verschiedene Maßnahmen geschehen:
 * etc.
 
 Um einige dieser Ziele zu erreichen wurden erste User Stories erstellt:
-[[]]
+[[DemoMode anschalten]]
+[[DemoMode ausschalten]]
+[[Schrift vergrößern]]
+[[Mauszeiger (Hand-Morph) vergrößern]]
+[[Mausklick visualisieren]]
