@@ -13,6 +13,7 @@
   * [[Test Auto Runner]]
 * **Developer's Guide**
   * [[Enter and Leave DemoMode]]
+  * [[Push & Pull Code]]
   * Code
     * [[SwtProjectXXDemo]]
     * [[FontDictionary]]
