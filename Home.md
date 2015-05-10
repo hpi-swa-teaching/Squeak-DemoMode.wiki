@@ -5,6 +5,8 @@
     * [[Schrift vergrößern]]
     * [[Mauszeiger (Hand-Morph) vergrößern]]
     * [[Mausklick visualisieren]]
-  * **Setup**
-    * [[GitHub, Monticello]]
-    * [[Setup Test Auto Runner]]
+* **Setup**
+  * [[GitHub, Monticello]]
+  * [[Setup Test Auto Runner]]
+* **Developer's Guide**
+  * [[Enter and Leave DemoMode]]
