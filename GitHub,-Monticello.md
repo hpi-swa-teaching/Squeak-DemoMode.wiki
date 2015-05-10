@@ -1,5 +1,3 @@
-Welcome to the SWT15-Project-11 wiki!
-
 Zuerst das Repo klonen mit (Verzeichnis ist egal): 'git clone https://github.com/HPI-SWA-Teaching/SWT15-Project-11.git'
 (unter Windows z.B. mit Git Bash)
 
