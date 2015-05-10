@@ -18,9 +18,9 @@ Um das Projekt von Github in das Squeak Image zu bekommen sind folgende Schritte
 
 5. Wenn ihr jetzt z.B. Code in dem ProjectXX-Core package ändert und commiten wollt:
 
-  *Monticello Browser* :arrow_right: *ProjectXX-Core* auswählen :arrow_right: auf filetree Repo und 'Save' klicken
+  *Monticello Browser* :arrow_right: *ProjectXX-Core* auswählen :arrow_right: auf *Filetree-Repo* und *Save* klicken
 
-6. Jetzt könnt ihr mit der Kommandozeile 'git status', 'git add', 'git commit' und 'git push' machen
+6. Jetzt könnt ihr mit der Kommandozeile *git status*, *git add*, *git commit* und *git push* machen
 
 
 
