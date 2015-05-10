@@ -12,7 +12,7 @@
       * [[Mausklick visualisieren]]
 * **Setup**
   * [[GitHub, Monticello]]
-  * [[Setup Test Auto Runner]]
+  * [[Test Auto Runner]]
 * **Developer's Guide**
   * [[Enter and Leave DemoMode]]
   * Code
