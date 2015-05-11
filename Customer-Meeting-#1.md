@@ -6,7 +6,7 @@ Dienstag, 12.05.2015, 9:15 Uhr
 
 - [x] Einarbeitung in [[Git/Monticello | GitHub, Monticello]]
 - [x] Repository vorbereiten
-- [ ] Mit [Extreme-Programming](http://de.wikipedia.org/wiki/Extreme_Programming) vertraut machen 
+- [x] Mit [Extreme-Programming](http://de.wikipedia.org/wiki/Extreme_Programming) vertraut machen 
 - [x] Userstories vorbereiten
   * [[DemoMode anschalten]]
   * [[DemoMode ausschalten]]
