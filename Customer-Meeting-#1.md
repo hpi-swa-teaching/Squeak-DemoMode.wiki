@@ -13,3 +13,10 @@ Dienstag, 12.05.2015, 9:15 Uhr
   * [[Schrift vergrößern]]
   * [[Mauszeiger (Hand-Morph) vergrößern]]
   * [[Mausklick visualisieren]]
+
+## Was muss getan werden? ##
+
+* Ui über Workspace erreichen
+  * dort per klick den DemoMode an- und ausschalten
+  * Schriftgröße vergrößern bei anschalten
+  * Schriftgröße verkleinern bei ausschalten
