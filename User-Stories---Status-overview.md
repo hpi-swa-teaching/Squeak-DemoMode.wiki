@@ -1,0 +1,19 @@
+**Overview of Userstories and their priority**
+
+
+***
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+| 1      | enable/disable Demo mode |  2 | User can en/disable the demo mode via a UI Interface. ||
+| 2 | scale fonts | 4 | after enabling the demomode the font scales bigger in all windows without having to reopen them. On disable they scale back in the same way.|
+| 3 | show hit keys | 6 | At the top the last pressed key gets displayed.|
+| 4 | scale mousepointer | 5| the mousepointer gets bigger after enabling demomode and scales back to normal on disable.| 
+| 5 | show clicks | 6 | highlight mouseclicks with translucent circle.|
+
+***
+*Future Userstories*
+
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+| 0| visualize clicks with squeak color| - |Highlight the mouseclicks in squeak with the squeak color matching that click|
+|0|show key combinations| - | Not only show last key pressed but also key combinations.|
