@@ -3,11 +3,6 @@
   * [[Old Demo Mode]]
   * Anforderungen
     * [[User Stories]]
-      * [[DemoMode anschalten]]
-      * [[DemoMode ausschalten]]
-      * [[Schrift vergrößern]]
-      * [[Mauszeiger (Hand-Morph) vergrößern]]
-      * [[Mausklick visualisieren]]
 * **Setup**
   * [[GitHub, Monticello]]
   * [[Test Auto Runner]]
