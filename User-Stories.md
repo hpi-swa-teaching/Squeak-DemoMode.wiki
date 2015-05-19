@@ -2,12 +2,16 @@
 
 
 ***
+due 2015-06-19
+
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
 | 1      | enable/disable Demo mode |  2 | User can en/disable the demo mode via a UI Interface. ||
 | 2 | scale fonts | 4 | after enabling the demomode the font scales bigger in all windows without having to reopen them. On disable they scale back in the same way.|
 | 3 | show hit keys | 6 | At the top the last pressed key gets displayed.|
 ***
+due 2015-05-26
+
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
 | 4 | scale mousepointer | 5| the mousepointer gets bigger after enabling demomode and scales back to normal on disable.| 
