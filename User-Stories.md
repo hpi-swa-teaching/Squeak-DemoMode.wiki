@@ -24,5 +24,5 @@ due 2015-05-26
 | ------------- |:-------------:| -----:|------:|
 | 0| visualize clicks with squeak color| 2 |Highlight the mouseclicks in squeak with the squeak color matching that click|
 |0|show key combinations| 4 | Not only show last key pressed but also key combinations (combination + resulting character) .|
-|0| 3 Button UI |-| Enable 3 types of demomode via UI: off, small, large
+|0| 3 Button UI | 4 | Enable 3 types of demomode via UI: off, small, large
 |0| scale demomode fonts on DPI | - | depending on the screen DPI the font sizes should scale differently
