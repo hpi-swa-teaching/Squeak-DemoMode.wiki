@@ -12,11 +12,11 @@ due 2015-06-19
 ***
 due 2015-05-26
 
-|x| Priority        | Userstory           | Complexity | Details  | 
+| Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
-| [ ] |4 | scale mousepointer | 5| the mousepointer gets bigger after enabling demomode and scales back to normal on disable.| 
-| |5 | show clicks | 3 | highlight mouseclicks with translucent circle.|
-|6 || 3 Button UI | 4 | Enable 3 types of demomode via UI: off, small, large
+|4 | scale mousepointer | 5| the mousepointer gets bigger after enabling demomode and scales back to normal on disable.| 
+|5 | show clicks | 3 | highlight mouseclicks with translucent circle.|
+|6 | 3 Button UI | 4 | Enable 3 types of demomode via UI: off, small, large
 |7||show key combinations| 4 | Not only show last key pressed but also key combinations (combination + resulting character) .|
 
 ***
