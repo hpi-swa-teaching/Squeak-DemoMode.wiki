@@ -12,8 +12,11 @@
   * [[Push & Pull Code]]
   * [[Enter and Leave DemoMode]]
   * Code
-    * [[SwtProjectXXDemo]]
-    * [[FontDictionary]]
+    * [[DemoMode]]
+    * [[DMGui]]
+    * [[DMInputHandler]]
+    * [[DMMouseHighlighter]]
+    * [[DMViewHandler]]
 * **Customer Meetings**
   * [[Customer Meeting 12.05.2015 | Customer Meeting #1]]
   * [[Customer Meeting 19.05.2015 | Customer Meeting #2]]
