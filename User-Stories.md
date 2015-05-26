@@ -36,4 +36,4 @@ due 2015-06-02
 | 12 | scale windows | 6 |  |
 
 
-|0| scale demomode fonts on DPI | - | depending on the screen DPI the font sizes should scale differently|
+|0| scale demomode fonts on DPI | / | depending on the screen DPI the font sizes should scale differently|
