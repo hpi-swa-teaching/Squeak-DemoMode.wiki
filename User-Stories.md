@@ -20,11 +20,20 @@ due 2015-05-26
 |7|show key combinations| 4 | Not only show last key pressed but also key combinations (combination + resulting character) .|
 
 ***
+due 2015-06-02
+
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+| 8 | visualize clicks with squeak color| 2 |Highlight the mouseclicks in squeak with the squeak color matching that click|
+| 9 | finish show key combinations| 5 | see prio 7 |
+| 10 | finish scale mousepointer | 3 | see prio 4 |
+| 11 | animate clicks | 2 | ...using the [animation package](https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/animations) |
+***
 *Future Userstories*
 
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
-| 8| visualize clicks with squeak color| 2 |Highlight the mouseclicks in squeak with the squeak color matching that click|
+| 12 | scale windows | 6 |  |
 
 
 |0| scale demomode fonts on DPI | - | depending on the screen DPI the font sizes should scale differently
