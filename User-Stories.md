@@ -34,7 +34,7 @@ due 2015-06-02
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
 | 12 | scale windows | 6 |  |
-|0| scale demomode fonts on DPI |  | depending on the screen DPI the font sizes should scale differently|
-|0| prettify display of keystrokes | - | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
-|0| enable/disable keystroke display | - | a button of some sort which enables/disables the keystroke display
-|0| screencast capability|-| enable the user to start a screencast of the squeak image for demos|
+|0| scale demomode fonts on DPI | 6 | depending on the screen DPI the font sizes should scale differently|
+|0| prettify display of keystrokes | 6 | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
+|0| enable/disable keystroke display | 1 | a button of some sort which enables/disables the keystroke display
+|0| screencast capability| 10 | enable the user to start a screencast of the squeak image for demos|
