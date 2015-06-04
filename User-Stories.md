@@ -31,7 +31,10 @@ due 2015-06-02
 
 ***
 due 2015-06-09
-| 12 | scale windows | 6 |  |
+
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+|12| scale windows | 6 |  |
 |13| prettify display of keystrokes | 6 | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
 |14| enable/disable keystroke display | 1 | a button of some sort which enables/disables the keystroke display|
 |15| spike screencast | 5 | |
