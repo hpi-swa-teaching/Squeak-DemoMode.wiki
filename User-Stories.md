@@ -2,7 +2,7 @@
 
 
 ***
-due 2015-06-19
+due 2015-05-19
 
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
