@@ -18,3 +18,4 @@
 * **Customer Meetings**
   * [[Customer Meeting 12.05.2015 | Customer Meeting #1]]
   * [[Customer Meeting 19.05.2015 | Customer Meeting #2]]
+  * [[Customer Meeting 04.06.2015 | Customer Meeting #4]]
