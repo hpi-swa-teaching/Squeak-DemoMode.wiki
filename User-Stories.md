@@ -28,13 +28,17 @@ due 2015-06-02
 | 9 | finish show key combinations| 5 | see prio 7 |
 | 10 | finish scale mousepointer | 3 | see prio 4 |
 | 11 | animate clicks | 2 | ...using the [animation package](https://www.hpi.uni-potsdam.de/hirschfeld/trac/SqueakCommunityProjects/wiki/animations) |
+
+***
+due 2015-06-09
+| 12 | scale windows | 6 |  |
+|13| prettify display of keystrokes | 6 | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
+|14| enable/disable keystroke display | 1 | a button of some sort which enables/disables the keystroke display|
+|15| spike screencast | 5 | |
 ***
 *Future Userstories*
 
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
-| 12 | scale windows | 6 |  |
-|13| prettify display of keystrokes | 6 | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
-|14| enable/disable keystroke display | 1 | a button of some sort which enables/disables the keystroke display|
 |15| screencast capability| 10 | enable the user to start a screencast of the squeak image for demos|
 |16| scale demomode fonts on DPI | 6 | depending on the screen DPI the font sizes should scale differently|
