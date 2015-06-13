@@ -38,6 +38,23 @@ due 2015-06-09
 |13| prettify display of keystrokes | 6 | make the displayed keystrokes look like keyboard chiclets (maybe fade them out | 
 |14| enable/disable keystroke display | 1 | a button of some sort which enables/disables the keystroke display|
 |15| spike screencast | 5 | |
+
+***
+*due 2015-06-16*
+
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+|16| style UI| 5 | style Demomode UI to fit Autotestrunner| 
+|17| Menueintegration| 2 | integrate the Demomode in the Applicationmenue|
+|18| Hotkeys | 3 | use $MODIFIER+KEY to start/stop screencast and modify the UI accordingly|
+
+***
+*due 2015-06-23*
+
+| Priority        | Userstory           | Complexity | Details  | 
+| ------------- |:-------------:| -----:|------:|
+|19| Screencast on morph| 5 | start the screencast for special Morph in the image or with default. Acceptanc criteria: vorher auswaehlen; last active morph before button/hotkey;default: world; 2 record button: 1x morph 1x world|
+|20| mousepointer in screencast| 5 | show mousepointer in screencast
 ***
 *Future Userstories*
 
