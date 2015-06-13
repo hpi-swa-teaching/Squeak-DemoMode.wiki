@@ -60,5 +60,8 @@ due 2015-06-09
 
 | Priority        | Userstory           | Complexity | Details  | 
 | ------------- |:-------------:| -----:|------:|
-|15| screencast capability| 10 | enable the user to start a screencast of the squeak image for demos|
-|16| scale demomode fonts on DPI | 6 | depending on the screen DPI the font sizes should scale differently|
+|-| screencast capability| 10 | enable the user to start a screencast of the squeak image for demos|
+|-| scale demomode fonts on DPI | 6 | depending on the screen DPI the font sizes should scale differently|
+|-| nice mousepointer | - | scale mouspointer with better resolution/ anti aliasing (look at etoys project)|
+|-| disable hardwarecursor| - | don't use hardware cursor|
+|-| screencast -> video| - | render the captured screencast to a common videoformat inside squeak for usage in presentations etc|
