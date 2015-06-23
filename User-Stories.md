@@ -65,4 +65,4 @@ due 2015-06-09
 |-| nice mousepointer | - | scale mouspointer with better resolution/ anti aliasing (look at etoys project)|
 |-| disable hardwarecursor| - | don't use hardware cursor|
 |-| screencast -> video| - | render the captured screencast to a common videoformat inside squeak for usage in presentations etc|
-|-| play Screencast again | - | have an option to replay the Screencast|
+|-| play Screencast again | 3 | have an option to replay the Screencast|
